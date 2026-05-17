@@ -1,0 +1,7 @@
+name = "kaorimushi-frontend"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-05-17"
+
+[build]
+command = "npm run build"
+watch_dir = "src"
