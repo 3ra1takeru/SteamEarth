@@ -6,3 +6,8 @@ build/
 !.env.example
 .DS_Store
 .cloudflare/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
